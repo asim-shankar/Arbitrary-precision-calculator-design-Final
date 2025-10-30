@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BigCalc - Advanced Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+    
+    <div class="app-container">
+        <header class="header">
+            <h1 class="title">
+                <span class="icon">🧮</span>
+                <span class="blue">Big</span><span class="white">Calc</span>
+                <span class="subtitle">Arbitrary Precision Calculator</span>
+            </h1>
+            <div class="feature-badges">
+                <span class="badge">Binary Converter</span>
+                <span class="badge">Gray Code</span>
+                <span class="badge">Big Numbers</span>
+            </div>
+        </header>
+        
+        <div class="calculator-wrapper">
+            <div class="calculator">
+                <div class="display-section">
+                    <input type="text" id="display" placeholder="0" readonly>
+                    <div class="display-info">
+                        <span id="char-count">0 chars</span>
+                        <span id="mode-indicator">Standard Mode</span>
+                    </div>
+                </div>
+                
+                <div class="buttons">
+                    <button class="btn-number">7</button>
+                    <button class="btn-number">8</button>
+                    <button class="btn-number">9</button>
+                    <button class="btn-operator">/</button>
+                    
+                    <button class="btn-number">4</button>
+                    <button class="btn-number">5</button>
+                    <button class="btn-number">6</button>
+                    <button class="btn-operator">*</button>
+                    
+                    <button class="btn-number">1</button>
+                    <button class="btn-number">2</button>
+                    <button class="btn-number">3</button>
+                    <button class="btn-operator">-</button>
+                    
+                    <button class="btn-number">0</button>
+                    <button class="btn-number">.</button>
+                    <button id="equals" class="btn-equals">=</button>
+                    <button class="btn-operator">+</button>
+                    
+                    <button id="clear" class="btn-clear">C</button>
+                    <button id="clear-entry" class="btn-clear">CE</button>
+                    <button class="btn-number">(</button>
+                    <button class="btn-number">)</button>
+                    
+                    <button id="b2g" class="btn-converter">
+                        <span class="btn-label">Binary → Gray</span>
+                        <span class="btn-symbol">B→G</span>
+                    </button>
+                    <button id="g2b" class="btn-converter">
+                        <span class="btn-label">Gray → Binary</span>
+                        <span class="btn-symbol">G→B</span>
+                    </button>
+                </div>
+                
+                <div id="result" class="result-section"></div>
+                
+                <div class="info-panel">
+                    <div class="info-item">
+                        <span class="info-icon">⚡</span>
+                        <span class="info-text">Arbitrary Precision</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">🔢</span>
+                        <span class="info-text">Code Conversion</span>
+                    </div>
+                </div>
+            </div>
+            
+            <aside class="side-panel">
+                <h3>Quick Guide</h3>
+                <div class="guide-item">
+                    <strong>Binary → Gray:</strong>
+                    <p>Enter binary (e.g., 1011) → Click B→G</p>
+                </div>
+                <div class="guide-item">
+                    <strong>Gray → Binary:</strong>
+                    <p>Enter gray code (e.g., 1110) → Click G→B</p>
+                </div>
+                <div class="guide-item">
+                    <strong>Big Numbers:</strong>
+                    <p>Calculate with numbers of any size!</p>
+                </div>
+            </aside>
+        </div>
+        
+        <footer class="footer">
+            <p>💡 Supports unlimited precision arithmetic & binary conversions</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
